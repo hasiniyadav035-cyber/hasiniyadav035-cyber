@@ -1,5 +1,4 @@
-# 💫 About Me:
-## Hasini Yadav: Computer Science Student | Gen AI Enthusiast | Media Club President
+# Hasini Yadav: Computer Science Student | Gen AI Enthusiast | Media Club President
 
 I build practical, well-thought-out solutions with a focus on clarity, logic, and real-world relevance.  Interested in **internships and hackathons** where learning, ownership, and impact matter.
 
